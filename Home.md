@@ -9,4 +9,4 @@ Sl. No|Student Name|Address|Hobbies|
 4|Vaishnav K | Gadag|playing|
 
 
-| [https://images.app.goo.gl/mqcocmeVNC5Y53MVA](https://images.app.goo.gl/mqcocmeVNC5Y53MVA)|
+![](https://startupsmagazine.co.uk/sites/default/files/2020-10/AdobeStock_251439633ed.jpg))
